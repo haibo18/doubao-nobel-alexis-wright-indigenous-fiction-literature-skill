@@ -1,0 +1,7 @@
+name = "doubao-nobel-alexis-wright-indigenous-fiction-literature-skill"
+version = "0.1.0"
+
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
